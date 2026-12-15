@@ -5,7 +5,7 @@ Looking for strong engineering teams where I can contribute early and keep growi
 
 ## 💥 Experience I Bring
 
-- 👉 **Instructional Assistant (Course Tutor) @ UC San Diego** — Mentored 190+ students in computer graphics, helping develop & debug Python rendering pipelines using **Balboa**, while teaching **rasterization, shader programming, & GPU-powered rendering with Slang/SlangPy**.
+- 👉 **Instructional Assistant, Computer Graphics @ UC San Diego** — Mentored 170+ students in computer graphics, helping develop & debug Python rendering pipelines using **Balboa**, while teaching **rasterization, shader programming, & GPU-powered rendering with Slang/SlangPy**.
 
 - 👉 **[Founding Software Engineer @ RudraHealth AI](https://www.rudrahealth.ai/)** — Led 0 → 1 development of a **HIPAA-compliant healthcare platform** using **Next.js, PostgreSQL, & Google Cloud Run**, architecting backend workflows for patient engagement, security, & rewards.
 
