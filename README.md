@@ -7,7 +7,7 @@ Looking for strong engineering teams where I can contribute early and keep growi
 
 - 👉 **[Founding Software Engineer @ RudraHealth AI](https://www.rudrahealth.ai/)** — Led 0 → 1 development of a **HIPAA-compliant healthcare platform** using **Next.js, PostgreSQL, & Google Cloud Run**, architecting backend workflows for patient engagement, security, & rewards.
 
-- **👉 Undergraduate Researcher - Machine Learning Development @ CSES Innovate** — Architected modular, AI-driven platform to enable E2E translation between audio, symbolic notation (MIDI), & sheet music
+- **👉 Undergraduate LLM Researcher @ CSES Innovate** — Conducting research in mechanistic interpretability of LLMs under the mentorship of a PhD researcher affiliated with UC San Diego's Belkin Lab. 
 
 - 👉 **Instructional Assistant, Computer Graphics @ UC San Diego** — Mentored 170+ students in computer graphics, helping develop & debug Python rendering pipelines using **Balboa**, while teaching **rasterization, shader programming, & GPU-powered rendering with Slang/SlangPy**.
   
